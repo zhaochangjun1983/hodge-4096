@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "note": "expect_sha256 由各证书脚本自算并写入自己的 JSON；此处为登记值，repro_all.py 逐条比对。",
+  "note": "expect_sha256 是证书脚本自算的字节哈希（随平台浮点末位漂移，只作指纹）；expect_canon 是语义摘要（丢自引用 sha256、浮点与大整数折零、key 排序后重算），跨平台稳定，作判定依据。",
   "certs": [
     {
       "id": "cy4_fermat_quintic",
@@ -9,7 +9,9 @@
       "args": [],
       "expect_sha256": "57bd3788ad75555bf1dfc629c3e291b6ff74decc8f1a7efeb3ed14fb597a8b3d",
       "core": true,
-      "timeout": 300
+      "timeout": 300,
+      "json": "certs/cy4_fermat_quintic/cy4_cert.json",
+      "expect_canon": "e91fdcd8dda18eb45d26cb9c6f711989fadd9c3a2c051e147dcc0e4544f794a6"
     },
     {
       "id": "cy4_multi_prime",
@@ -18,16 +20,22 @@
       "args": [],
       "expect_sha256": "c3e2fd8c0f842b82b6972b987c5b1e677a875c5f976ccec808d03d969352d509",
       "core": true,
-      "timeout": 900
+      "timeout": 900,
+      "json": "certs/cy4_multi_prime/cy4_multi_prime.json",
+      "expect_canon": "f07143aa8fbb8b5d95413d46df34406c1878797f00f9f0c850bdbd157ee236d5"
     },
     {
       "id": "prime_log_uniformity",
       "claim": "C-01",
       "script": "certs/prime_log_uniformity/prime_log_check.py",
-      "args": ["1000000"],
+      "args": [
+        "1000000"
+      ],
       "expect_sha256": "22c27d0cac95854e337b573e4b1f6fad95bb7fac6020b8e3cdb8f57e430a4dfc",
       "core": true,
-      "timeout": 600
+      "timeout": 600,
+      "json": "certs/prime_log_uniformity/prime_log_check.json",
+      "expect_canon": "4b9bf7593723092ef4dc659d44807d8a325e0d35f1774fa78a9ffdde7b50b7fa"
     },
     {
       "id": "rh_delta_audit",
@@ -36,7 +44,9 @@
       "args": [],
       "expect_sha256": "3e45db8158583cd9c1d5d53abac2a4296a8ed78d543a715c47fd4a059a51e7f8",
       "core": true,
-      "timeout": 600
+      "timeout": 600,
+      "json": "certs/rh_delta_audit/audit_delta.json",
+      "expect_canon": "ad0dec72d561f7e407b0eaccd252653a08affda0c137a1eb5cfc05f5d28ef7cc"
     },
     {
       "id": "k3_delsarte",
