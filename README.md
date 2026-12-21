@@ -1,5 +1,8 @@
 # 4096：CY4 上同调的机器核验
 
+[![repro](https://github.com/zhaochangjun1983/hodge-4096/actions/workflows/repro.yml/badge.svg?branch=main)](https://github.com/zhaochangjun1983/hodge-4096/actions/workflows/repro.yml)
+
+
 **163 个素数、166/166 项检查全过、4096 维分次代数、Lean 4 内核判定且不依赖任何公理。**
 
 顺带，这条线把我们自己写过的一篇关于黎曼猜想的论文跑死了 —— 见 [C-01](#c-01)。
