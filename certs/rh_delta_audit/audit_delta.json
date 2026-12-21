@@ -1,0 +1,129 @@
+{
+  "rows": [
+    {
+      "T": 7,
+      "x": 1096.6,
+      "pi_x": 183,
+      "L": 0.14285714285714285,
+      "delta_200": 0.097482,
+      "delta_exact": 0.108411,
+      "K_200": 0.350671,
+      "K_exact": 0.389986,
+      "lnT_over_T": 0.277987
+    },
+    {
+      "T": 8,
+      "x": 2981.0,
+      "pi_x": 429,
+      "L": 0.125,
+      "delta_200": 0.091994,
+      "delta_exact": 0.094325,
+      "K_200": 0.353917,
+      "K_exact": 0.362885,
+      "lnT_over_T": 0.25993
+    },
+    {
+      "T": 9,
+      "x": 8103.1,
+      "pi_x": 1019,
+      "L": 0.1111111111111111,
+      "delta_200": 0.073582,
+      "delta_exact": 0.076526,
+      "K_200": 0.301398,
+      "K_exact": 0.313457,
+      "lnT_over_T": 0.244136
+    },
+    {
+      "T": 10,
+      "x": 22026.5,
+      "pi_x": 2466,
+      "L": 0.1,
+      "delta_200": 0.070865,
+      "delta_exact": 0.071676,
+      "K_200": 0.307762,
+      "K_exact": 0.311284,
+      "lnT_over_T": 0.230259
+    },
+    {
+      "T": 11,
+      "x": 59874.1,
+      "pi_x": 6048,
+      "L": 0.09090909090909091,
+      "delta_200": 0.066715,
+      "delta_exact": 0.067377,
+      "K_200": 0.306047,
+      "K_exact": 0.309081,
+      "lnT_over_T": 0.21799
+    },
+    {
+      "T": 12,
+      "x": 162754.8,
+      "pi_x": 14912,
+      "L": 0.08333333333333333,
+      "delta_200": 0.059766,
+      "delta_exact": 0.060302,
+      "K_200": 0.288617,
+      "K_exact": 0.291208,
+      "lnT_over_T": 0.207076
+    },
+    {
+      "T": 13,
+      "x": 442413.4,
+      "pi_x": 37128,
+      "L": 0.07692307692307693,
+      "delta_200": 0.056008,
+      "delta_exact": 0.056573,
+      "K_200": 0.283865,
+      "K_exact": 0.286732,
+      "lnT_over_T": 0.197304
+    },
+    {
+      "T": 14,
+      "x": 1202604.3,
+      "pi_x": 93117,
+      "L": 0.07142857142857142,
+      "delta_200": 0.052401,
+      "delta_exact": 0.05297,
+      "K_200": 0.277983,
+      "K_exact": 0.281003,
+      "lnT_over_T": 0.188504
+    },
+    {
+      "T": 15,
+      "x": 3269017.4,
+      "pi_x": 234855,
+      "L": 0.06666666666666667,
+      "delta_200": 0.049227,
+      "delta_exact": 0.049989,
+      "K_200": 0.272668,
+      "K_exact": 0.27689,
+      "lnT_over_T": 0.180537
+    }
+  ],
+  "K200_mean": 0.30477,
+  "K200_std": 0.027869,
+  "Kexact_mean": 0.313614,
+  "Kexact_std": 0.036398,
+  "K_last4_200": [
+    0.2886,
+    0.2839,
+    0.278,
+    0.2727
+  ],
+  "K_last4_exact": [
+    0.2912,
+    0.2867,
+    0.281,
+    0.2769
+  ],
+  "K_200_vs_exact_max_rel_diff": 0.100811,
+  "definition": "mu_T = (1/pi(x)) sum_{p<=x} delta_{log p mod 2pi}; Delta(T,C) = sup_{|I|=C/T} |mu_T(I)-mu_0(I)|; K = Delta*T/lnT",
+  "verdict": {
+    "K_is_definitional": false,
+    "K_equals_quarter_certified": false,
+    "K_trend": "slowly decreasing toward ~0.25; at T=15 K_exact≈0.277, not yet 0.25",
+    "sampling_artifact": false,
+    "note": "200-arc estimator underestimates the exact sup by up to ~10%; K=1/4 remains a numerical hypothesis, not a theorem."
+  },
+  "sha256": "3e45db8158583cd9c1d5d53abac2a4296a8ed78d543a715c47fd4a059a51e7f8"
+}

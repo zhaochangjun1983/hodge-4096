@@ -1,0 +1,24 @@
+{
+  "N": 1000000,
+  "pi_N": 78498,
+  "arc_fraction": 0.1,
+  "arc_width_rad": 0.6283185307179586,
+  "arc_count": 19484,
+  "arc_ratio": 0.24821,
+  "uniform_ratio": 0.1,
+  "ratio_vs_uniform": 2.4821,
+  "arc_by_k": {
+    "1": 69,
+    "2": 19415
+  },
+  "fourier_c1_magnitude": 0.675006,
+  "fourier_c1_real": 0.615489,
+  "fourier_c1_imag": 0.27714,
+  "predicted_arc_mass_density_eu": 0.248035,
+  "predicted_c1_magnitude": 0.674603,
+  "c1_expected_if_uniform": 0.0,
+  "verdict": "NON-UNIFORM",
+  "ratio_below_uniform": false,
+  "note": "theta_p = log p mod 2pi; finite-U density ~ e^u/u; the circle measure does not converge to Lebesgue (the arc ratio oscillates with U mod 2pi).",
+  "sha256": "22c27d0cac95854e337b573e4b1f6fad95bb7fac6020b8e3cdb8f57e430a4dfc"
+}

@@ -1,0 +1,6 @@
+name = "lgqformal"
+version = "0.1.0"
+defaultTargets = ["LGQFormal"]
+
+[[lean_lib]]
+name = "LGQFormal"

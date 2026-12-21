@@ -1,0 +1,72 @@
+{
+  "p": 11,
+  "n_tuples": 820,
+  "checks": {
+    "S_anz_is_integer": true,
+    "S_anz": 229295,
+    "S_anz_expected": true,
+    "trace": 20845,
+    "N_aff": 369501,
+    "N_aff_expected": true,
+    "N_aff_formula_integral": true,
+    "tate_count": 400,
+    "tate_count_expected": true,
+    "galois_orbits": 100,
+    "galois_orbits_expected": true,
+    "orbit_sizes": [
+      4
+    ],
+    "power_sum_1_integer": true,
+    "power_sum_2_integer": true,
+    "power_sum_3_integer": true,
+    "power_sum_all_1_integer": true,
+    "power_sum_all_2_integer": true,
+    "dim_R4": 120,
+    "dim_R9": 580,
+    "dim_R14": 120,
+    "sum_dims": 4096,
+    "jacobian_expected": true,
+    "chi_expected": true,
+    "b4_expected": true,
+    "h22_expected": true
+  },
+  "power_sums_tate_only": {
+    "1": 48400,
+    "2": 5856400,
+    "3": 708624400
+  },
+  "power_sums_all": {
+    "1": 20845,
+    "2": 6061495
+  },
+  "jacobian_dims": {
+    "0": 1,
+    "1": 6,
+    "2": 21,
+    "3": 56,
+    "4": 120,
+    "5": 216,
+    "6": 336,
+    "7": 456,
+    "8": 546,
+    "9": 580,
+    "10": 546,
+    "11": 456,
+    "12": 336,
+    "13": 216,
+    "14": 120,
+    "15": 56,
+    "16": 21,
+    "17": 6,
+    "18": 1
+  },
+  "b4_prim": 820,
+  "b4": 821,
+  "h22": 581,
+  "chern_h4_coeff": 165,
+  "chi": 825,
+  "all_checks_pass": true,
+  "n_checks": 8,
+  "n_pass": 8,
+  "sha256": "57bd3788ad75555bf1dfc629c3e291b6ff74decc8f1a7efeb3ed14fb597a8b3d"
+}

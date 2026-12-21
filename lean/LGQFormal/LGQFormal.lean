@@ -1,0 +1,1 @@
+import LGQFormal.JacobianRing

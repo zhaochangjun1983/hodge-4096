@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+.lake/
+lake-packages/
+build/
+dist/
+.DS_Store
+Thumbs.db
